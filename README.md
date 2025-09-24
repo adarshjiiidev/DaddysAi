@@ -12,7 +12,6 @@ A Next.js application with AI capabilities, authentication, and MongoDB integrat
 
 ### Environment Variables
 Make sure to set up the following environment variables in your deployment platform:
-- `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`: Your Clerk public key
 - `CLERK_SECRET_KEY`: Your Clerk secret key
 - `GOOGLE_AI_API_KEY`: Your Google AI API key
 - `NEXT_PUBLIC_VERCEL_ANALYTICS`: Set to "true" to enable analytics
